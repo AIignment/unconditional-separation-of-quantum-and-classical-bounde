@@ -27,6 +27,8 @@ Prove unconditionally that bounded-error quantum polynomial time (BQP) strictly 
 
 - [[programs/unconditional-separation-of-quantum-and-classical-bounde/pm-019-formalize|Formalize Unconditional Separation of Quantum and Classical Bounded-Error Polynomial Time (BQP != BPP) in Lean 4]] `verified` · w20
 - [[programs/unconditional-separation-of-quantum-and-classical-bounde/pm-019-frontier|Map barriers, subcases & attack frontier for Unconditional Separation of Quantum and Classical Bounded-Error Polynomial Time (BQP != BPP)]] `verified` · w30
+- [[programs/unconditional-separation-of-quantum-and-classical-bounde/frt_8b71d007f711|Push the frontier: Unconditional Separation of Quantum and Classical Bounded-Error Polynomial Time (BQP != BPP)]] `verified` · w60
+- [[programs/unconditional-separation-of-quantum-and-classical-bounde/task_5ba97b4f66d83a51|Bound exact classical simulation by the number of T gates]] `verified` · w10
 
 <!-- agihome:end -->
 
